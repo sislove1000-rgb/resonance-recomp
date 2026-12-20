@@ -4,7 +4,7 @@ package io.github.iamwilmar.resonanceport;
 // Lo que distingue a este juego en los archivos del usuario: el resto de la pantalla de inicio es igual en cada port.
 final class Game {
     static final String NAME = "Final Fantasy Resonance";
-    static final long APP_ID = 0x0100606026F12000L;
+    static final long APP_ID = 0x0100B8A026F14000L;
     // Versions are recognised by the build ID of the ExeFS main (bytes 0x40-0x53 of the NSO header). KNOWN_BUILDS:
     // {build ID, version, size of VERSION_FILE in that version's RomFS or null}. STRICT_VERSION: only those builds
     // (ports with address-specific patches); otherwise any build of the game is accepted with a notice.
